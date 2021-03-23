@@ -34,7 +34,7 @@ Reminder: Uninstalling the app will remove all the app data stored locally. We m
 
 ## imink API
 
-The following APIs are adopted to make imink easier to use. These APIs won’t make any requests or uploads, and is not related to the user or personal data.
+The following APIs are adopted to make imink easier to use. These APIs do not upload data, and is not related to the user or personal data.
 
 ##### Fetching battle schedule
 
