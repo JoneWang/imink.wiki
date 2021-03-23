@@ -14,7 +14,9 @@
 
 此 API 的作用仅为计算登录授权中的 f 参数。f 参数由 NSO app 中，libvoip.so 中的 gen_audio_h 和 gen_audio_h2 计算。此算法由 [@NexusMine](https://twitter.com/NexusMine) 破解并提供。
 
-f 参数将决定是否能正常获取最终的 iksm_session（获取游戏数据必须使用 iksm_session）。在 [splatnet2statink](https://github.com/frozenpandaman/splatnet2statink) 和 [ikaWidget2](https://apps.apple.com/us/app/id1271025591) 两个项目中也使用此 API。
+f 参数将决定是否能正常获取最终的 iksm_session（获取游戏数据必须使用 iksm_session）。
+
+在 [splatnet2statink](https://github.com/frozenpandaman/splatnet2statink) 和 [ikaWidget2](https://apps.apple.com/us/app/id1271025591) 两个项目中也使用此 API。
 
 [More information](https://github.com/frozenpandaman/splatnet2statink/wiki/api-docs)
 
