@@ -1,1 +1,0 @@
-# imink privacy policy
