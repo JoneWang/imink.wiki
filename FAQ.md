@@ -1,47 +1,45 @@
-## 1.使用 imink 时我的数据安全吗？
+# Is my data safe while using imink?
 
-使用 imink 需要通过你的任天堂账号登录，获取游戏数据，在此过程中所有的请求，都使用安全的 HTTPS。
+Syncing battle and Salmon Run results in imink requires you to log in with your Nintendo Account. All the connection is secure and the requests are performed solely over HTTPS.
 
-### 登录中的安全
+## Login Security
 
-登录中，将会请求以下三个服务器：
+Requests will be sent to the following three servers during the login process:
 
-#### SplatNet2
+- SplatNet 2
 
-与 NSO 应用使用相同的请求流程。并且目标服务器是完全安全可信的，是直接访问任天堂的官方服务器。
+This is the official Nintendo server providing service for Nintendo Switch Online app.
 
-#### flapg API ([@NexusMine](https://twitter.com/NexusMine))
+- flapg API ([@NexusMine](https://twitter.com/NexusMine))
 
-此 API 的作用仅为计算登录授权中的 f 参数。f 参数由 NSO app 中，libvoip.so 中的 gen_audio_h 和 gen_audio_h2 计算。此算法由 [@NexusMine](https://twitter.com/NexusMine) 破解并提供。
+The use of this API is to return a value f that can be sent to Nintendo to generate an iksm_session cookie, which is used to access SplatNet 2 information (e.g. stage rotation, shop, user battles). The value f is calculated from gen_audio_h and gen_audio_h2 in libvoip.so of Nintendo Switch Online app.
 
-f 参数将决定是否能正常获取最终的 iksm_session（获取游戏数据必须使用 iksm_session）。
-
-在 [splatnet2statink](https://github.com/frozenpandaman/splatnet2statink) 和 [ikaWidget2](https://apps.apple.com/us/app/id1271025591) 两个项目中也使用此 API。
+This API is also used by [splatnet2statink](https://github.com/frozenpandaman/splatnet2statink) and [ikaWidget2](https://apps.apple.com/us/app/id1271025591).
 
 [More information](https://github.com/frozenpandaman/splatnet2statink/wiki/api-docs)
 
-#### splatnet2statink API ([@frozenpandaman](https://twitter.com/frozenpandaman))
+- splatnet2statink API ([@frozenpandaman](https://twitter.com/frozenpandaman))
 
-为了避免 flapg API 被滥用，必须使用此 API 进行授权才可以使用。
+To prevent abuse, the splatnet2statink API must be used in conjunction with flapg API in order to generate f tokens.
 
-_如果你想使用 flapg API 和 splatnet2statink API，则必须联系他们并获得批准_
+If you wish use the flapg API and splatnet2statink API, please reach out their respective developers for prior approval.
 
 [More information](https://github.com/frozenpandaman/splatnet2statink/wiki/api-docs)
 
-### 游戏数据
+## Game Data
 
-与你有关联的游戏数据将完全保存在本地，不会向上传到任何地方。
+All your personal game data will only be stored locally on your device, and will not be uploaded anywhere else.
 
-***注意：如果删除应用将会导致数据丢失（未来将会加入导出数据功能）。***
+Reminder: Uninstalling the app will remove all the app data stored locally. We may support data export in the future.
 
-#### imink API
+## imink API
 
-为了 imink 更加方便的使用，以下与游戏相关的 API 将被使用。此 API 将不会上传任何数据，并且数据和用户无关联。
+The following APIs are adopted to make imink easier to use. These APIs won’t make any requests or uploads, and is not related to the user or personal data.
 
-##### https://api.imink.jone.wang/schedules
+- Fetching battle schedule
 
-获取当前战斗日程
+https://api.imink.jone.wang/schedules
 
-##### https://api.imink.jone.wang/salmonrun_schedules
+- Fetching Salmon Run schedule
 
-获取打工日程
+https://api.imink.jone.wang/salmonrun_schedules
