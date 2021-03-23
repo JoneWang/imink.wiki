@@ -1,6 +1,6 @@
 ## 1.使用 imink 时我的数据安全吗？
 
-使用 imink 需要通过你的任天堂账号登录，获取游戏数据，在此过程中所有的请求，都使用安全的 HTTPS。
+使用 imink 需要通过你的任天堂账号登录，获取游戏数据，在此过程中所有的请求，都使用安全的 HTTPS。你的游戏数据将只会保存在本地（同时这将意味着删除应用将会导致数据丢失）。
 
 ### 登录中的安全
 
@@ -18,7 +18,7 @@ f 参数将决定是否能正常获取最终的 iksm_session（获取游戏数�
 
 [More information](https://github.com/frozenpandaman/splatnet2statink/wiki/api-docs)
 
-### splatnet2statink API ([@frozenpandaman](https://twitter.com/frozenpandaman))
+#### splatnet2statink API ([@frozenpandaman](https://twitter.com/frozenpandaman))
 
 为了避免 flapg API 被滥用，必须使用此 API 进行授权才可以使用。
 
@@ -28,6 +28,16 @@ _如果你想使用 flapg API 和 splatnet2statink API，则必须联系他们�
 
 ### 游戏数据
 
-游戏数据完全保存在本地，不会向上传到任何地方。
+游戏数据完全保存在本地，不会向上传到任何地方。如果删除应用将会导致数据丢失（未来将会加入导出数据功能）。
 
-如果删除应用将会导致数据丢失（未来将会加入导出数据功能）。
+#### imink API
+
+为了 imink 更加方便的使用，以下与游戏相关的 API 将被使用。此 API 将不会上传任何数据，并且数据和用户无关联。
+
+##### https://api.imink.jone.wang/schedules
+
+获取当前战斗日程
+
+##### https://api.imink.jone.wang/salmonrun_schedules
+
+获取打工日程
