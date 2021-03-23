@@ -1,3 +1,5 @@
+[简体中文](https://github.com/JoneWang/imink/wiki/FAQ-zh_Hans)
+
 # Is my data safe while using imink?
 
 Syncing battle and Salmon Run results in imink requires you to log in with your Nintendo Account. All the connection is secure and the requests are performed solely over HTTPS.
@@ -15,8 +17,6 @@ This is the official Nintendo server providing service for Nintendo Switch Onlin
 The use of this API is to return a value f that can be sent to Nintendo to generate an iksm_session cookie, which is used to access SplatNet 2 information (e.g. stage rotation, shop, user battles). The value f is calculated from gen_audio_h and gen_audio_h2 in libvoip.so of Nintendo Switch Online app.
 
 This API is also used by [splatnet2statink](https://github.com/frozenpandaman/splatnet2statink) and [ikaWidget2](https://apps.apple.com/us/app/id1271025591).
-
-[More information](https://github.com/frozenpandaman/splatnet2statink/wiki/api-docs)
 
 ##### splatnet2statink API ([@frozenpandaman](https://twitter.com/frozenpandaman))
 
