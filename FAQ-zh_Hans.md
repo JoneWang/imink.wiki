@@ -18,6 +18,6 @@
 
 #### imink API
 
-为了 imink 更加方便的使用，以下与游戏相关的 API 将被使用。此 API 将不会上传数据，并且数据和用户无关联。
+我们创建了一些 API 使 imink 更加方便的使用：
 
 [imink API Documentation](https://github.com/JoneWang/imink/wiki/imink-API-Documentation)
