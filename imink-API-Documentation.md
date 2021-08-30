@@ -12,7 +12,7 @@ curl -X "POST" "https://api.imink.jone.wang/f" \
      -d $'{
   "timestamp": "{{timestamp}}",
   "request_id": "{{request_id}}",
-  "hash_method": "1",
+  "hash_method": "1", # or 2
   "token": "{{token}}"
 }'
 ```
