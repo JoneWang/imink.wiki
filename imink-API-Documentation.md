@@ -1,4 +1,4 @@
-You are free to use these APIs, but you need to set the correct `User-Agent` and let me know you are using it. Thanks!
+You are free to use these APIs, but you need to set the proper `User-Agent` and let me know you are using it. Thanks!
 
 ***
 
