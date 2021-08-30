@@ -18,6 +18,6 @@
 
 #### imink API
 
-我们创建了一些 API 使 imink 更加方便的使用：
+我们创建了一些 API 供 imink 使用：
 
 [imink API Documentation](https://github.com/JoneWang/imink/wiki/imink-API-Documentation)
