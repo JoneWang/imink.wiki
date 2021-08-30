@@ -15,3 +15,7 @@
 我们创建了一些 API 供 imink 使用：
 
 [imink API Documentation](https://github.com/JoneWang/imink/wiki/imink-API-Documentation)
+
+### 登录流程
+
+![Login Flow](https://github.com/JoneWang/imink/raw/master/Resources/Login%20Flow.svg)
