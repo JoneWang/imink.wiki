@@ -17,3 +17,7 @@ All your personal game data will only be stored locally on your device, and will
 The following APIs are adopted to make imink easier to use:
 
 [imink API Documentation](https://github.com/JoneWang/imink/wiki/imink-API-Documentation)
+
+### Login Flow
+
+![Login Flow](https://github.com/JoneWang/imink/raw/master/Resources/Login%20Flow.svg)
