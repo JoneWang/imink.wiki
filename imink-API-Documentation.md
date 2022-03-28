@@ -6,7 +6,7 @@ You are free to use these APIs, but you need to set the proper `User-Agent` and 
 
 Request:
 ```
-curl -X "POST" "https://api.imink.jone.wang/f" \
+curl -X "POST" "https://api.imink.app/f" \
      -H 'User-Agent: {{ Your app name }}/{{ Your app version }}' \
      -H 'Content-Type: application/json; charset=utf-8' \
      -d $'{
@@ -32,7 +32,7 @@ This API must be used in the login flow to calculate the f parameter. It is gene
 
 Request:
 ```
-curl "https://api.imink.jone.wang/schedules" \
+curl "https://api.imink.app/schedules" \
      -H 'User-Agent: {{Your app name}}/{{Your app version}}'
 ```
 
@@ -40,6 +40,6 @@ curl "https://api.imink.jone.wang/schedules" \
 
 Request:
 ```
-curl "https://api.imink.jone.wang/salmonrun_schedules" \
+curl "https://api.imink.app/salmonrun_schedules" \
      -H 'User-Agent: {{Your app name}}/{{Your app version}}'
 ```
