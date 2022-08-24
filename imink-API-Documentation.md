@@ -8,6 +8,8 @@ You are free to use these APIs, but you need to set the proper `User-Agent` and 
 
 This is only a temporary solution, if the api request takes too long, you will still get the error. I am working on a new api that will generate timestamp on the server.
 
+If you submit a timestamp of length 13 and still encounter frequent login errors. Please try to manually reduce the submitted timestamp by 0~1000 milliseconds.
+
 # F API
 
 Request:
