@@ -2,6 +2,10 @@ You are free to use these APIs, but you need to set the proper `User-Agent` and 
 
 ***
 
+### 2022-8-24 Update: 
+
+**The `timestamp` must now be set to milliseconds, otherwise you will encounter a 9599 error. The correct timestamp length is 13.**
+
 # F API
 
 Request:
