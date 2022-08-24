@@ -6,9 +6,9 @@ You are free to use these APIs, but you need to set the proper `User-Agent` and 
 
 **The `timestamp` must now be set to milliseconds, otherwise you will encounter a 9599 error. The correct timestamp length is 13.**
 
-This is only a temporary solution, if the api request takes too long, you will still get the error. I am working on a new api that will generate timestamp on the server.
-
 If you submit a timestamp of length 13 and still encounter frequent login errors. Please try to manually reduce the submitted timestamp by 0~1000 milliseconds.
+
+After subtracting the timestamp by 1000 milliseconds it behaves well in imink.
 
 # F API
 
