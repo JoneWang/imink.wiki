@@ -32,7 +32,7 @@ curl -X "POST" "https://api.imink.app/f" \
 }'
 ```
 
-Response:
+### Response:
 ```
 {
   "request_id": "c6e9d62d-7c05-4c9a-8f1a-b6d799fdd5ff",
