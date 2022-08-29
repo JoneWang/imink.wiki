@@ -6,11 +6,13 @@ You are free to use these APIs, but you need to set the proper `User-Agent` and 
 
 [More information about the 2022-8-24 update.](https://github.com/samuelthomas2774/nxapi/discussions/10#discussioncomment-3464443) (Thanks to [@samuelthomas2774](https://github.com/samuelthomas2774) for the information)
 
-### Request:
+### URL:
 
 `POST` `https://api.imink.app/f`
 
-### JSON:
+### Body:
+
+`JSON`
 
 * token : `String`, **Required**. Get it from NSO api
 * hash_method : `Number or String`, **Required**. 1 or 2
