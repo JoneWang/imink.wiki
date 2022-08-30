@@ -6,6 +6,8 @@ You are free to use these APIs, but you need to set the proper `User-Agent` and 
 
 [More information about the 2022-8-24 update.](https://github.com/samuelthomas2774/nxapi/discussions/10#discussioncomment-3464443) (Thanks to [@samuelthomas2774](https://github.com/samuelthomas2774) for the information)
 
+I created a new project for the f API. [To learn more please visit here](https://github.com/imink-app/f-API).
+
 ### URL:
 
 `POST` `https://api.imink.app/f`
